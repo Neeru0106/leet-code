@@ -153,6 +153,7 @@
 | [2744-find-maximum-number-of-string-pairs](https://github.com/Neeru0106/leet-code/tree/main/2744-find-maximum-number-of-string-pairs/) | Easy |
 | [2828-check-if-a-string-is-an-acronym-of-words](https://github.com/Neeru0106/leet-code/tree/main/2828-check-if-a-string-is-an-acronym-of-words/) | Easy |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/Neeru0106/leet-code/tree/main/2914-minimum-number-of-changes-to-make-binary-string-beautiful/) | Medium |
+| [3136-valid-word](https://github.com/Neeru0106/leet-code/tree/main/3136-valid-word/) | Easy |
 | [3274-check-if-two-chessboard-squares-have-the-same-color](https://github.com/Neeru0106/leet-code/tree/main/3274-check-if-two-chessboard-squares-have-the-same-color/) | Easy |
 | [3340-check-balanced-string](https://github.com/Neeru0106/leet-code/tree/main/3340-check-balanced-string/) | Easy |
 | [3442-maximum-difference-between-even-and-odd-frequency-i](https://github.com/Neeru0106/leet-code/tree/main/3442-maximum-difference-between-even-and-odd-frequency-i/) | Easy |
