@@ -1,28 +1,30 @@
 class Solution {
     public boolean isValid(String word) {
         int n=word.length();
+        boolean v=false;
+        boolean c=false;
         if(n<3){
             return false;
         }
-        word=word.toLowerCase();
-        boolean v=false;
-        boolean c=false;
-        for(char c1:word.toCharArray()){
-            if(c1<='z' && c1>='a'){
-                if(c1=='a' || c1=='e' || c1=='i' || c1=='o' || c1=='u'){
+        else{
+            for(int i=0;i<n;i++){
+                char ch=word.charAt(i);
+                if(ch>='0'&& ch<='9'){
+                 continue;
+                }
+                else if(ch>='a' && ch<='z' || ch>='A' && ch<='Z'){
+                if(ch=='a' || ch=='e'|| ch=='i' || ch=='o' || ch=='u' ||  ch == 'A' || ch == 'E' || ch == 'I' || ch == 'O' || ch == 'U'){
                     v=true;
-                } else{
+                }
+                else{
                     c=true;
                 }
-            } else if(c1>='0' && c1<='9'){
-                continue;
-            } else{
-                return false;
+                }
+                else{
+                    return false;
+                }
             }
         }
-        if(v && c){
-            return true;
-        }
-        return false;
+        return v&&c;
     }
 }
