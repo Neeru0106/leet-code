@@ -83,6 +83,7 @@
 | [3315-construct-the-minimum-bitwise-array-ii](https://github.com/Neeru0106/leet-code/tree/main/3315-construct-the-minimum-bitwise-array-ii/) | Medium |
 | [3432-count-partitions-with-even-sum-difference](https://github.com/Neeru0106/leet-code/tree/main/3432-count-partitions-with-even-sum-difference/) | Easy |
 | [3467-transform-array-by-parity](https://github.com/Neeru0106/leet-code/tree/main/3467-transform-array-by-parity/) | Easy |
+| [3487-maximum-unique-subarray-sum-after-deletion](https://github.com/Neeru0106/leet-code/tree/main/3487-maximum-unique-subarray-sum-after-deletion/) | Easy |
 | [3606-coupon-code-validator](https://github.com/Neeru0106/leet-code/tree/main/3606-coupon-code-validator/) | Easy |
 | [3618-split-array-by-prime-indices](https://github.com/Neeru0106/leet-code/tree/main/3618-split-array-by-prime-indices/) | Medium |
 | [3637-trionic-array-i](https://github.com/Neeru0106/leet-code/tree/main/3637-trionic-array-i/) | Easy |
@@ -308,6 +309,7 @@
 | [2932-maximum-strong-pair-xor-i](https://github.com/Neeru0106/leet-code/tree/main/2932-maximum-strong-pair-xor-i/) | Easy |
 | [3005-count-elements-with-maximum-frequency](https://github.com/Neeru0106/leet-code/tree/main/3005-count-elements-with-maximum-frequency/) | Easy |
 | [3442-maximum-difference-between-even-and-odd-frequency-i](https://github.com/Neeru0106/leet-code/tree/main/3442-maximum-difference-between-even-and-odd-frequency-i/) | Easy |
+| [3487-maximum-unique-subarray-sum-after-deletion](https://github.com/Neeru0106/leet-code/tree/main/3487-maximum-unique-subarray-sum-after-deletion/) | Easy |
 | [3606-coupon-code-validator](https://github.com/Neeru0106/leet-code/tree/main/3606-coupon-code-validator/) | Easy |
 | [4048-count-values-with-equally-spaced-occurrences-i](https://github.com/Neeru0106/leet-code/tree/main/4048-count-values-with-equally-spaced-occurrences-i/) | Easy |
 | [4049-count-values-with-equally-spaced-occurrences-ii](https://github.com/Neeru0106/leet-code/tree/main/4049-count-values-with-equally-spaced-occurrences-ii/) | Medium |
@@ -391,6 +393,7 @@
 | [1827-minimum-operations-to-make-the-array-increasing](https://github.com/Neeru0106/leet-code/tree/main/1827-minimum-operations-to-make-the-array-increasing/) | Easy |
 | [2027-minimum-moves-to-convert-string](https://github.com/Neeru0106/leet-code/tree/main/2027-minimum-moves-to-convert-string/) | Easy |
 | [2375-construct-smallest-number-from-di-string](https://github.com/Neeru0106/leet-code/tree/main/2375-construct-smallest-number-from-di-string/) | Medium |
+| [3487-maximum-unique-subarray-sum-after-deletion](https://github.com/Neeru0106/leet-code/tree/main/3487-maximum-unique-subarray-sum-after-deletion/) | Easy |
 ## Stack
 | Problem Name | Difficulty |
 | ------- | ------- |
